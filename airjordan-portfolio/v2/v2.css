@@ -86,22 +86,24 @@ body.is-red .nav__snkrs img { filter: brightness(0) invert(1); }
 .cw { position: absolute; inset: 0; display: grid; place-items: center; overflow: hidden; }
 .js .cw + .cw { clip-path: circle(var(--r, 0%) at var(--x, 50%) var(--y, 54%)); }
 .cw--white { background: var(--paper); color: var(--ink); }
-.cw--grey { background: var(--grey); color: #fff; }
-.cw--red { background: var(--red); color: #fff; }
+/* cinza e vermelho ganham uma luz atrás do tênis; o vermelho virou vinho para o tênis vermelho não sumir no fundo */
+.cw--grey { background: radial-gradient(58% 52% at 44% 52%, #3B3B3B, #1E1E1E 72%, #161616); color: #fff; }
+.cw--red { background: radial-gradient(56% 50% at 44% 52%, #5E0B18, #2B050C 62%, #150307); color: #fff; }
 .cw__name { position: absolute; top: 50%; left: 50%; transform: translate(calc(-50% + var(--tx, 0px)), -54%); font-family: var(--display); font-size: clamp(180px, 34vw, 620px); line-height: 1; letter-spacing: -.02em; white-space: nowrap; pointer-events: none; }
 .cw--white .cw__name { color: var(--stone); }
-.cw--grey .cw__name { color: #303030; }
-.cw--red .cw__name { color: #C9203B; }
+.cw--grey .cw__name { color: #2E2E2E; }
+.cw--red .cw__name { color: var(--red); }
 .cw__shoe { position: relative; width: min(58vw, 780px); aspect-ratio: 1; transform: translateX(-6vw); }
 .cw__shoe img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transform: scale(.94) rotate(-3deg); transition: opacity .55s var(--ease), transform .8s var(--ease); filter: drop-shadow(0 30px 36px rgba(0, 0, 0, .28)); }
 .cw__shoe img.is-on { opacity: 1; transform: none; }
-.cw--grey .cw__shoe img, .cw--red .cw__shoe img { filter: drop-shadow(0 30px 40px rgba(0, 0, 0, .5)); }
+.cw--grey .cw__shoe img, .cw--red .cw__shoe img { filter: drop-shadow(0 30px 40px rgba(0, 0, 0, .55)); }
+.cw--red .cw__floor { background: radial-gradient(closest-side, rgba(0, 0, 0, .6), transparent); }
 .cw__floor { position: absolute; left: 18%; right: 18%; bottom: 20%; height: 30px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, .28), transparent); z-index: -1; }
 
 .card { position: absolute; right: clamp(20px, 5vw, 80px); top: 50%; transform: translateY(-40%); width: min(300px, 80vw); padding: 22px 22px 20px; border-radius: 4px; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
 .cw--white .card { background: rgba(255, 255, 255, .72); border: 1px solid rgba(10, 10, 10, .1); }
 .cw--grey .card { background: rgba(14, 14, 14, .62); border: 1px solid rgba(255, 255, 255, .1); }
-.cw--red .card { background: rgba(10, 10, 10, .82); border: 1px solid rgba(255, 255, 255, .08); }
+.cw--red .card { background: rgba(12, 2, 5, .7); border: 1px solid rgba(229, 37, 42, .28); }
 .card__idx { display: block; font-family: var(--cond); font-size: 15px; letter-spacing: .2em; opacity: .55; margin-bottom: 14px; }
 .card__name { margin: 0; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1; letter-spacing: .005em; }
 .card__sub { display: block; margin-top: 6px; font-family: var(--cond); font-size: 16px; letter-spacing: .14em; opacity: .7; }
@@ -164,6 +166,7 @@ body.is-red .nav__snkrs img { filter: brightness(0) invert(1); }
   .footer__big { font-size: 20vw; white-space: nowrap; }
   .hero__foot { flex-direction: column; align-items: flex-start; }
   .manifesto__big { font-size: 13vw; }
+  .colorways { height: 540vh; }
   .cw { place-items: start center; }
   .cw__name { top: 30%; font-size: 40vw; }
   .cw__shoe { width: 92vw; margin-top: 14svh; transform: none; }
