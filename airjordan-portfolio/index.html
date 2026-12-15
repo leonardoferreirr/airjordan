@@ -25,9 +25,10 @@
   <meta name="twitter:description" content="Três colorways. Uma só atitude. Drops na SNKRS." />
   <meta name="twitter:image" content="assets/jordan-bulls.jpg" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- fontes servidas pelo próprio site (antes vinham do Google e travavam a primeira pintura) -->
+  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/aj1-red-1.webp" as="image" fetchpriority="high" />
 
   <link rel="stylesheet" href="styles/reset.css" />
   <link rel="stylesheet" href="styles/main.css" />
@@ -36,7 +37,7 @@
 
 <!-- ════════════════════════════════ LOADING ════════════════════════════════ -->
 <div class="loader" id="loader" aria-hidden="true">
-  <img class="loader__img" src="assets/23.png" alt="" />
+  <img class="loader__img" src="assets/23.webp" alt="" width="600" height="464" />
   <span class="loader__line"></span>
 </div>
 
@@ -59,7 +60,7 @@
 <!-- ════════════════════════════════ NAV FIXA ════════════════════════════════ -->
 <nav class="nav">
   <a class="nav__logo" href="#hero" aria-label="Jordan">
-    <img src="assets/jumpman.jpg" alt="Jumpman" />
+    <img src="assets/jumpman.webp" alt="Jumpman" width="160" height="160" decoding="async" />
   </a>
   <ul class="nav__links">
     <li><a href="#white">White</a></li>
@@ -68,42 +69,39 @@
     <li><a href="#drop">Drop</a></li>
   </ul>
   <a class="nav__snkrs" href="#drop" aria-label="SNKRS">
-    <img src="assets/snkrs.png" alt="SNKRS" />
+    <img src="assets/snkrs.webp" alt="SNKRS" width="797" height="530" decoding="async" />
   </a>
 </nav>
 
+<main>
 <!-- ════════════════════════════════ HERO ════════════════════════════════ -->
 <section class="hero reveal" id="hero">
 
   <h1 class="visually-hidden">Air Jordan 1 Low — Drops</h1>
 
-  <header class="hero__top">
-    <span class="hero__tag hero__tag--right">Air Jordan 1 Low · 3 colorways</span>
-  </header>
 
   <div class="hero__center">
 
     <span class="hero__bg-text" aria-hidden="true">AIR&nbsp;JORDAN</span>
 
-    <span class="hero__kicker"><span>Since 1985</span></span>
 
     <div class="hero__shoe">
       <div class="hero__cycle">
-        <img src="assets/aj1-red-1.png"   alt="Air Jordan 1 Low" data-i="1"/>
-        <img src="assets/aj1-grey-2.png"  alt="" data-i="2"/>
-        <img src="assets/aj1-white-3.png" alt="" data-i="3"/>
-        <img src="assets/aj1-red-4.png"   alt="" data-i="4"/>
-        <img src="assets/aj1-grey-5.png"  alt="" data-i="5"/>
-        <img src="assets/aj1-white-1.png" alt="" data-i="6"/>
-        <img src="assets/aj1-red-2.png"   alt="" data-i="7"/>
-        <img src="assets/aj1-grey-3.png"  alt="" data-i="8"/>
-        <img src="assets/aj1-white-4.png" alt="" data-i="9"/>
-        <img src="assets/aj1-red-5.png"   alt="" data-i="10"/>
-        <img src="assets/aj1-grey-1.png"  alt="" data-i="11"/>
-        <img src="assets/aj1-white-2.png" alt="" data-i="12"/>
-        <img src="assets/aj1-red-3.png"   alt="" data-i="13"/>
-        <img src="assets/aj1-grey-4.png"  alt="" data-i="14"/>
-        <img src="assets/aj1-white-5.png" alt="" data-i="15"/>
+        <img src="assets/aj1-red-1.webp"   alt="Air Jordan 1 Low" data-i="1" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-grey-2.webp"  alt="" data-i="2" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-white-3.webp" alt="" data-i="3" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-red-4.webp"   alt="" data-i="4" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-grey-5.webp"  alt="" data-i="5" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-white-1.webp" alt="" data-i="6" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-red-2.webp"   alt="" data-i="7" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-grey-3.webp"  alt="" data-i="8" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-white-4.webp" alt="" data-i="9" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-red-5.webp"   alt="" data-i="10" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-grey-1.webp"  alt="" data-i="11" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-white-2.webp" alt="" data-i="12" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-red-3.webp"   alt="" data-i="13" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-grey-4.webp"  alt="" data-i="14" width="1080" height="1080" decoding="async" />
+        <img src="assets/aj1-white-5.webp" alt="" data-i="15" width="1080" height="1080" decoding="async" />
       </div>
       <div class="hero__shoe-glow"></div>
     </div>
@@ -127,17 +125,16 @@
 <!-- ════════════════════════════════ MANIFESTO ════════════════════════════════ -->
 <section class="manifesto reveal" id="manifesto">
   <div class="manifesto__bg" aria-hidden="true">
-    <img src="assets/jordan-bulls.jpg" alt="" />
+    <img src="assets/jordan-bulls.webp" alt="" width="856" height="1177" loading="lazy" decoding="async" />
   </div>
   <div class="manifesto__overlay" aria-hidden="true"></div>
   <div class="manifesto__grain" aria-hidden="true"></div>
 
   <div class="manifesto__content">
-    <span class="manifesto__cite">— Slam Dunk Contest, fev. 1985</span>
-    <p class="manifesto__big">
-      Greatness <em>is not</em> given.<br/>
-      It <span class="manifesto__highlight">is taken</span>.
-    </p>
+    <h2 class="manifesto__big">
+      <span class="linha"><span class="linha-cel">Greatness</span> <em>is not</em> given.</span>
+      <span class="linha">It <span class="manifesto__highlight">is taken</span>.</span>
+    </h2>
     <p class="manifesto__lede">Foi assim quando Michael saltou em 1985. Foi assim que o Jordan 1 Low virou ícone, não pela técnica, mas pela cor que ninguém ia usar.</p>
   </div>
 </section>
@@ -153,15 +150,15 @@
       <span class="spread__side-name">/&nbsp;White</span>
     </span>
 
-    <h2 class="spread__title-bg" aria-hidden="true">WHITE</h2>
+    <div class="spread__title-bg" aria-hidden="true">WHITE</div>
 
     <div class="shoe">
       <div class="shoe__stack">
-        <img src="assets/aj1-white-1.png" alt="Air Jordan 1 Low White angle 1" />
-        <img src="assets/aj1-white-2.png" alt="" />
-        <img src="assets/aj1-white-3.png" alt="" />
-        <img src="assets/aj1-white-4.png" alt="" />
-        <img src="assets/aj1-white-5.png" alt="" />
+        <img src="assets/aj1-white-1.webp" alt="Air Jordan 1 Low White angle 1" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-white-2.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-white-3.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-white-4.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-white-5.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
       </div>
       <div class="shoe__floor"></div>
     </div>
@@ -172,7 +169,7 @@
     </div>
 
     <aside class="info-card info-card--white">
-      <h3 class="info-card__name">Air Jordan 1 Low</h3>
+      <h2 class="info-card__name">Air Jordan 1 Low</h2>
       <span class="info-card__sub">Court White · OG</span>
       <ul class="info-card__list">
         <li><strong>Drop</strong> 12.05.2026</li>
@@ -203,15 +200,15 @@
       <span class="spread__side-name">/&nbsp;Grey</span>
     </span>
 
-    <h2 class="spread__title-bg" aria-hidden="true">GREY</h2>
+    <div class="spread__title-bg" aria-hidden="true">GREY</div>
 
     <div class="shoe">
       <div class="shoe__stack">
-        <img src="assets/aj1-grey-1.png" alt="Air Jordan 1 Low Grey angle 1" />
-        <img src="assets/aj1-grey-2.png" alt="" />
-        <img src="assets/aj1-grey-3.png" alt="" />
-        <img src="assets/aj1-grey-4.png" alt="" />
-        <img src="assets/aj1-grey-5.png" alt="" />
+        <img src="assets/aj1-grey-1.webp" alt="Air Jordan 1 Low Grey angle 1" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-grey-2.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-grey-3.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-grey-4.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-grey-5.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
       </div>
       <div class="shoe__floor"></div>
     </div>
@@ -222,7 +219,7 @@
     </div>
 
     <aside class="info-card info-card--grey">
-      <h3 class="info-card__name">Air Jordan 1 Low</h3>
+      <h2 class="info-card__name">Air Jordan 1 Low</h2>
       <span class="info-card__sub">Wolf Grey · Stealth</span>
       <ul class="info-card__list">
         <li><strong>Drop</strong> 19.05.2026</li>
@@ -253,15 +250,15 @@
       <span class="spread__side-name">/&nbsp;Red</span>
     </span>
 
-    <h2 class="spread__title-bg" aria-hidden="true">RED</h2>
+    <div class="spread__title-bg" aria-hidden="true">RED</div>
 
     <div class="shoe">
       <div class="shoe__stack">
-        <img src="assets/aj1-red-1.png" alt="Air Jordan 1 Low Red angle 1" />
-        <img src="assets/aj1-red-2.png" alt="" />
-        <img src="assets/aj1-red-3.png" alt="" />
-        <img src="assets/aj1-red-4.png" alt="" />
-        <img src="assets/aj1-red-5.png" alt="" />
+        <img src="assets/aj1-red-1.webp" alt="Air Jordan 1 Low Red angle 1" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-red-2.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-red-3.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-red-4.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
+        <img src="assets/aj1-red-5.webp" alt="" width="1080" height="1080" loading="lazy" decoding="async" />
       </div>
       <div class="shoe__floor"></div>
     </div>
@@ -272,7 +269,7 @@
     </div>
 
     <aside class="info-card info-card--red">
-      <h3 class="info-card__name">Air Jordan 1 Low</h3>
+      <h2 class="info-card__name">Air Jordan 1 Low</h2>
       <span class="info-card__sub">Chicago · Bred Toe</span>
       <ul class="info-card__list">
         <li><strong>Drop</strong> 26.05.2026</li>
@@ -295,12 +292,11 @@
 <!-- ════════════════════════════════ DROP ════════════════════════════════ -->
 <section class="drop reveal" id="drop">
   <div class="drop__bg-mark" aria-hidden="true">
-    <img src="assets/snkrs.png" alt="" />
+    <img src="assets/snkrs.webp" alt="" width="797" height="530" loading="lazy" decoding="async" />
   </div>
 
   <div class="drop__content">
-    <span class="drop__kicker">— Coming up</span>
-    <h2 class="drop__title">DROPS<br/>NA SNKRS.</h2>
+    <h2 class="drop__title"><span class="linha">Drops</span><span class="linha">na SNKRS.</span></h2>
     <p class="drop__lede">Três datas. Três colorways. Uma fila virtual onde só o tênis decide quem entra.</p>
 
     <ul class="drop__schedule">
@@ -318,6 +314,8 @@
   </div>
 </section>
 
+</main>
+
 <!-- ════════════════════════════════ FOOTER ════════════════════════════════ -->
 <footer class="footer reveal">
   <div class="footer__row">
@@ -325,7 +323,7 @@
     <span>Air Jordan e SNKRS são marcas registradas da Nike, Inc.</span>
     <span>Concebido em 2026</span>
   </div>
-  <h3 class="footer__big">JUST DO IT.</h3>
+  <p class="footer__big">JUST DO IT.</p>
 </footer>
 
 <script src="scripts/main.js" defer></script>

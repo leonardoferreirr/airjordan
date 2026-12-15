@@ -8,12 +8,10 @@
   /* ─────────────────────────────────────────────
      0. LOADING SCREEN — esconde após 1.5s
      ───────────────────────────────────────────── */
+  // antes esperava o site inteiro baixar e ainda segurava 1,5 s: no celular a primeira tela demorava 6 s para aparecer
   const loader = document.getElementById("loader");
-  window.addEventListener("load", () => {
-    setTimeout(() => loader && loader.classList.add("is-done"), 1500);
-  });
-  // failsafe
-  setTimeout(() => loader && loader.classList.add("is-done"), 2400);
+  const fechaLoader = () => loader && loader.classList.add("is-done");
+  setTimeout(fechaLoader, 750);
 
   /* ─────────────────────────────────────────────
      1. CURSOR CUSTOM — dot + ring trailing
@@ -63,7 +61,7 @@
     requestAnimationFrame(tick);
   };
   // dispara após loading
-  setTimeout(() => counters.forEach(animateCount), 1700);
+  setTimeout(() => counters.forEach(animateCount), 950);
 
   /* ─────────────────────────────────────────────
      3. REVEAL · entrada cinematográfica das seções
